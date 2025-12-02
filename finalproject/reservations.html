@@ -1,0 +1,112 @@
+<!-- reservations.html -->
+<!-- Nancy Thummar - Adriana Cruz - Paola Assis -->
+
+<!DOCTYPE html>
+
+<head>
+    <!-- Website Title-->
+    <title>Brew &amp; Bloom - Reservations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="brandname">
+            <h1>Brew & Bloom</h1>
+            <p class="tagline">Sip &bull; Flourish &bull; Repeat</p>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="menu.php">Menu</a>
+            <a href="hours.html">Hours</a>
+            <a href="about.html">About</a>
+            <a href="reservations.html" class="active">Reservations</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="maincontent">
+
+            <h2>Reserve a Table</h2>
+
+            <div class="imageslideshow">
+                <img src="img/coffee.jpeg" alt="coffee" class="coffee">
+                <img src="img/bakery.jpeg" alt="bakery items" class="bakery">
+                <img src="img/matcha.jpeg" alt="matcha" class="matcha">
+            </div>
+
+
+            <p>
+
+                Planning a study session, coffee date, or small meetup? Use the form below to request
+                a reservation at Brew &amp; Bloom. We will confirm your booking by email.
+            </p>
+
+            <form id="reservationform" action="" method="post">
+                <!-- Name -->
+                <label for="reservename">Full Name:</label>
+                <input type="text" id="reservename" name="reservename" required>
+                <span class="errormessage" id="reservename_error"></span>
+
+                <!-- Email -->
+                <label for="reserveemail">Email:</label>
+                <input type="email" id="reserveemail" name="reserveemail" required>
+                <span class="errormessage" id="reserveemail_error"></span>
+
+                <!-- Phone -->
+                <label for="reservephone">Phone Number:</label>
+                <input type="tel" id="reservephone" name="reservephone" placeholder="(555) 123-4567" required>
+                <span class="errormessage" id="reservephone_error"></span>
+
+                <!-- Date -->
+                <label for="reservedate">Date:</label>
+                <input type="date" id="reservedate" name="reservedate" required>
+                <span class="errormessage" id="reservedate_error"></span>
+
+                <!-- Time -->
+                <label for="reservetime">Time:</label>
+                <input type="time" id="reservetime" name="reservetime" required>
+                <span class="errormessage" id="reservetime_error"></span>
+
+                <!-- Number of guests -->
+                <label for="reserveguests">Number of Guests:</label>
+                <input type="number" id="reserveguests" name="reserveguests" min="1" max="10" required>
+                <span class="errormessage" id="reserveguests_error"></span>
+
+                <!-- Seating preference -->
+                <label for="reserveseating">Seating Preference:</label>
+                <select id="reserveseating" name="reserveseating">
+                    <option value="">No preference</option>
+                    <option value="window">By the window</option>
+                    <option value="outdoor">Outdoor patio</option>
+                    <option value="quiet">Quiet corner</option>
+                </select>
+                <span class="errormessage" id="reserveseating_error"></span>
+
+                <!-- Notes -->
+                <label for="reservenotes">Special Requests:</label>
+                <textarea id="reservenotes" name="reservenotes" rows="3"
+                    placeholder="Allergies, accessibility needs, special occasion, etc."></textarea>
+                <span class="errormessage" id="reservenotes_error"></span>
+
+                <!-- Submit button -->
+                <button type="submit">Request Reservation</button>
+            </form>
+
+        </section>
+    </main>
+
+    <!-- Copyright footer -->
+    <footer>
+        <p>&copy; 2025 Brew &amp; Bloom. All rights reserved.</p>
+        <p>815 W Madison St, Tallahassee, FL</p>
+        <p>(448) 123-4567</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

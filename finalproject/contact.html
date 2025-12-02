@@ -1,0 +1,108 @@
+<!-- contact.html -->
+<!-- Nancy Thummar - Adriana Cruz - Paola Assis -->
+
+<!DOCTYPE html>
+
+<head>
+    <!-- Website Title-->
+    <title>Brew &amp; Bloom - Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="brandname">
+            <h1>Brew & Bloom</h1>
+            <p class="tagline">Sip &bull; Flourish &bull; Repeat</p>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="menu.php">Menu</a>
+            <a href="hours.html">Hours</a>
+            <a href="about.html">About</a>
+            <a href="reservations.html">Reservations</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="maincontent">
+
+            <h2>Contact Us</h2>
+
+            <div class="imageslideshow">
+                <img src="img/coffee.jpeg" alt="coffee" class="coffee">
+                <img src="img/bakery.jpeg" alt="bakery items" class="bakery">
+                <img src="img/matcha.jpeg" alt="matcha" class="matcha">
+            </div>
+
+
+            <div class="info-box">
+                <div class="contact-info">
+                    <p><strong>Address:</strong> 815 W Madison St, Tallahassee, FL</p>
+                </div>
+                <div class="contact-info">
+                    <p><strong>Phone:</strong> (448) 123-4567</p>
+                </div>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> contact-us@brewandbloom.com</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1160.4275607982531!2d-84.29689264258663!3d30.43610965908538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88ecf511922a3b69%3A0xef2fd469cdaaffd2!2s815%20W%20Madison%20St%20STE%20106%2C%20Tallahassee%2C%20FL%2032304!5e1!3m2!1sen!2sus!4v1763838021355!5m2!1sen!2sus"
+                    allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h3>Send Us a Message</h3>
+            <!-- Later:
+                 - Change action to a PHP script like php/contact_submit.php -->
+            <form id="contactForm" action="" method="post">
+                <!-- Name -->
+                <label for="contact_name">Name:</label>
+                <input type="text" id="contact_name" name="contact_name" required>
+                <span class="error" id="contact_name_error"></span>
+
+                <!-- Email -->
+                <label for="contact_email">Email:</label>
+                <input type="email" id="contact_email" name="contact_email" required>
+                <span class="error" id="contact_email_error"></span>
+
+                <!-- Subject -->
+                <label for="contact_subject">Subject:</label>
+                <input type="text" id="contact_subject" name="contact_subject" required>
+                <span class="error" id="contact_subject_error"></span>
+
+                <!-- Message -->
+                <label for="contact_message">Message:</label>
+                <textarea id="contact_message" name="contact_message" rows="4" required></textarea>
+                <span class="error" id="contact_message_error"></span>
+
+                <!-- Submit -->
+                <button type="submit">Send Message</button>
+            </form>
+
+        </section>
+        </section>
+    </main>
+
+    <!-- Copyright footer -->
+    <footer>
+        <p>&copy; 2025 Brew &amp; Bloom. All rights reserved.</p>
+        <p>815 W Madison St, Tallahassee, FL</p>
+        <p>(448) 123-4567</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

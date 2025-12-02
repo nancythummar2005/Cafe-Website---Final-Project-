@@ -1,0 +1,446 @@
+/* style.css 
+Nancy Thummar - Adriana Cruz - Paola Assis */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/*Overall website styles*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    background-color: #fafafa;
+    color: #333;
+}
+
+p {
+    font-family: 'Playfair Display', sans-serif;
+    text-align: justify;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*Header and Navigation Bar Styles*/
+
+header {
+    background-color: #4A3628;
+    color: #fff;
+    padding-top: 10px;
+}
+
+.brandname {
+    color: #F5EFE6;
+}
+
+.brandname h1 {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 30px;
+    margin: 0 10px;
+}
+
+.tagline {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #F5EFE6;
+    font-style: italic;
+    margin: 3px 10px 10px;
+}
+
+nav {
+    display: flex;
+    gap: 1rem;
+    margin: 0px;
+    padding: 8px 10px;
+    background-color: #a1896e;
+}
+
+nav a {
+    padding: 5px 8px;
+    color: #eee;
+    font-family: 'Playfair Display', sans-serif;
+    font-weight: 500;
+}
+
+
+nav a.active {
+    border-bottom: 2px solid #ffdd99;
+}
+
+
+nav a:hover,
+nav a:focus {
+    color: #fff;
+    background-color: #3D2C2E;
+}
+
+/*image slidehow*/
+
+.imageslideshow {
+    width: 100%;
+    max-width: 2500px;
+    margin: 0 auto;
+    overflow: hidden;
+    z-index: 1;
+    position: relative;
+    height: 550px;
+}
+
+.imageslideshow img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: fade 15s infinite;
+}
+
+.imageslideshow .coffee {
+    animation-delay: 0s;
+}
+
+.imageslideshow .bakery {
+    animation-delay: 5s;
+}
+
+.imageslideshow .matcha {
+    animation-delay: 10s;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+/*section: content style*/
+
+.maincontent {
+    display: flex;
+    background-color: #fafafa;
+    gap: 20px;
+    align-items: stretch;
+    width: 100%;
+    padding: 0 20px;
+    font-family: 'Playfair Display', sans-serif;
+    flex-direction: column;
+    margin: 20px auto 0;
+}
+
+.maincontent h2 {
+    width: fit-content;
+    border: double 6px #4A3628;
+    color: #8B5E34;
+    font-size: 25px;
+    padding: 10px 15px;
+    display: block;
+}
+
+.maincontent h3 {
+    width: fit-content;
+    border: none;
+    background-color: #4A3628;
+    padding: 15px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    color: white;
+    font-family: 'Playfair Display', sans-serif;
+}
+
+.maincontent p {
+    font-size: 18px;
+    font-style: italic;
+    font-family: 'Playfair Display', sans-serif;
+    margin: 8px 0 0;
+}
+
+/*welcome message style*/
+.welcome {
+    color: #FFF8F0;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #CBB49C;
+}
+
+/*Menu Page Table Styles*/
+
+.menu-table {
+    border-collapse: separate;
+    font-family: 'Playfair Display', serif;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border-radius: 12px;
+    border-spacing: 0 10px;
+    margin: 30px auto;
+    width: 60%;
+}
+
+.menu-table thead th {
+    padding: 12px 20px;
+    text-align: left;
+    color: #F5EFE6;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #4A3628;
+}
+
+.menu-table tbody tr {
+    background-color: #F5EFE6;
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+    border: solid #8B5E34 2px;
+}
+
+.menu-table tbody tr:hover {
+    background-color: #f5efe6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+.menu-table td {
+    padding: 12px 20px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+
+/* Menu Images */
+.menu-image {
+    margin-bottom: 5px;
+    display: block;
+    max-width: 80px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/*Add item Form*/
+
+.add-item {
+    border: 1px solid #ddd;
+    margin-top: 30px;
+    border-radius: 4px;
+    background-color: #fff;
+    padding: 15px;
+}
+
+.add-item h3 {
+    margin-top: 0;
+}
+
+.add-item form {
+    flex-direction: column;
+    gap: 10px;
+    display: flex;
+}
+
+
+.add-item label {
+    font-weight: bold;
+}
+
+.add-item input[type="text"],
+.add-item input[type="number"],
+.add-item textarea {
+    border: solid #ccc 1px;
+    padding: 8px;
+    border-radius: 4px;
+
+}
+
+.add-item button {
+    border: none;
+    border-radius: 4px;
+    align-self: flex-start;
+    padding: 8px 16px;
+    font-weight: bold;
+    background-color: #d35400;
+    cursor: pointer;
+    color: #fff;
+}
+
+.add-item button:hover {
+    background-color: #e67e22;
+}
+
+/*hours page style*/
+
+.openhours {
+    background-color: #fff;
+    width: 50%;
+}
+
+.open-status {
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 20px;
+    width: fit-content;
+    color: #27ae60;
+    border: double 4px #27ae60;
+}
+
+.status-closed {
+    color: #c0392b;
+    border: double 4px #c0392b;
+}
+
+.openhours th,
+.openhours td {
+    border: 2px solid #D8BFAF;
+    text-align: center;
+    padding: 12px;
+}
+
+.openhours thead {
+    background-color: #C9A37A;
+    color: #FFF8F0;
+}
+
+.openhours tbody tr:hover {
+    background-color: #E6CFC1;
+}
+
+/* Contact Page Style*/
+
+.info-box {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+}
+
+.contact-info {
+    flex: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    font-family: 'Playfair Display', sans-serif;
+    border: solid 2px;
+    border-radius: 10px;
+    background-color: #a1896e;
+    color: #4b3a39;
+}
+
+.contact-info p {
+    margin: 0;
+    text-align: center;
+    font-size: 18px;
+}
+
+.map-section {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 15px 0 10px;
+    padding: 0 20px;
+    border-radius: 10px;
+}
+
+.map-container iframe {
+    border: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.contact-form-section {
+    width: 100%;
+    margin: 20px auto;
+}
+
+#contactForm {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+button[type="submit"] {
+    background-color: #a1896e;
+    color: white;
+    padding: 4px 4px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: none;
+    font-weight: bold;
+}
+
+/* Reservations Page Style*/
+
+#reservationform {
+    display: flex;
+    border: 2px solid #CBB49C;
+    border-radius: 10px;
+    gap: 15px;
+    background-color: #FFF8F0;
+    flex-direction: column;
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#reservationform input,
+#reservationform select,
+#reservationform textarea {
+    box-sizing: border-box;
+    font-family: 'Playfair Display', sans-serif;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 6px;
+}
+
+#reservationform button[type="submit"]:hover {
+    background-color: #8B5E34;
+}
+
+/*Error Messages*/
+
+.errormessage {
+    display: block;
+    margin-bottom: 6px;
+    color: #c0392b;
+    font-size: 14px;
+}
+
+/*Footer*/
+
+footer p {
+    text-align: center;
+}
+
+footer {
+    padding: 15px 10px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #4A3628;
+
+}
